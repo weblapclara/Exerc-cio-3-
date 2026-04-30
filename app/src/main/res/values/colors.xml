@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="navyblue">#1C3276</color>
+    <color name="lightblue">#98B7F4</color>
+    <color name="lightblues">#E8EEFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pink">#E9FFC9E4</color>
+    <color name="wine">#330202</color>
+</resources>
